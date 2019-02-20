@@ -1,4 +1,4 @@
 Welcome to the Peace-of-Mind wiki!
 
-https://youtu.be/mKpOLhs7yUQ
+Demo: https://youtu.be/mKpOLhs7yUQ
 
